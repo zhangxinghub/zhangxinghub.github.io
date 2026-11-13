@@ -28,8 +28,6 @@ My **[Curriculum Vitae](https://www.dropbox.com/scl/fi/i1y7uuimfu1rowiuge98b/CV_
 
 ### Working Papers
   
--  **[Putting Preference for Randomization to Work -- Evidence from Field and Lab Experiments](https://zhongsongfa.weebly.com/uploads/4/8/4/4/48443905/20200515.pdf)**, with Songfa Zhong
-  
 -  **[Doing Less for More: Consumer Search and Undertreatment in Credence Service Markets](https://arxiv.org/abs/2503.21175)**, with Xiaoyan Xu, Weishi Lim, and Jeff Cai
 
 
