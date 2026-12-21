@@ -29,6 +29,7 @@ My **[Curriculum Vitae](https://www.dropbox.com/scl/fi/i1y7uuimfu1rowiuge98b/CV_
 ### Working Papers
   
 -  **[Doing Less for More: Consumer Search and Undertreatment in Credence Service Markets](https://arxiv.org/abs/2503.21175)**, with Xiaoyan Xu, Weishi Lim, and Jeff Cai
+-  **[Randomization Nudges](https://www.dropbox.com/scl/fi/yp38cwzubulj8h5xe561e/Randomization_Nudges.pdf?rlkey=hwrwe5cmfr9kopyxk4ojfs1rn&dl=0)**, with Jingcheng Fu and Songfa Zhong
 
 
 ### Awards and Fellowships
