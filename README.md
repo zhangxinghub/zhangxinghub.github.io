@@ -27,10 +27,10 @@ My **[Curriculum Vitae](https://www.dropbox.com/scl/fi/i1y7uuimfu1rowiuge98b/CV_
   > **Media coverage**: the Times, the Telegraph, the Daily Mail, Huffington Post, Xinhua News Agency, People.com.cn, Asian Scientists
 
 ### Working Papers
-  
--  **[Doing Less for More: Consumer Search and Undertreatment in Credence Service Markets](https://arxiv.org/abs/2503.21175)**, with Xiaoyan Xu, Weishi Lim, and Jeff Cai
--  **[Randomization Nudges](https://www.dropbox.com/scl/fi/yp38cwzubulj8h5xe561e/Randomization_Nudges.pdf?rlkey=hwrwe5cmfr9kopyxk4ojfs1rn&dl=0)**, with Jingcheng Fu and Songfa Zhong
 
+-  **[Withdrawal Design and Digital Addiction](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7887958)**, with Ganesh Iyer and Xiaoyan Xu  
+-  **[Randomization Nudges](https://www.dropbox.com/scl/fi/yp38cwzubulj8h5xe561e/Randomization_Nudges.pdf?rlkey=hwrwe5cmfr9kopyxk4ojfs1rn&dl=0)**, with Jingcheng Fu and Songfa Zhong
+-  **[Doing Less for More: Consumer Search and Undertreatment in Credence Service Markets](https://arxiv.org/abs/2503.21175)**, with Xiaoyan Xu, Weishi Lim, and Jeff Cai
 
 ### Awards and Fellowships
 
